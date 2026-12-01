@@ -3,7 +3,8 @@
 A go-to-market strategy for **Cash Flow IQ**, a mobile app that gives small business owners a clear view of their true cash position every day.
 
 **Role:** Product Manager | **Scope:** Market validation, positioning, launch planning, success metrics
-Strategy Document ![Document]()
+
+**Strategy Document ![Document]()
 
 ## Contents
 
@@ -315,5 +316,5 @@ This document shows an end-to-end, validation-led approach to launching a produc
 
 **Ann Amboka Amukasah** | Nairobi, Kenya
 
-- LinkedIn: [add link](https://www.linkedin.com/in/ann-amboka-amukasah)
+- LinkedIn: https://www.linkedin.com/in/ann-amboka-amukasah
 - Email:amukasahann@gmail.com
