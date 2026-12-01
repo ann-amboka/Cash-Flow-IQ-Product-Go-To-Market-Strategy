@@ -4,7 +4,7 @@ A go-to-market strategy for **Cash Flow IQ**, a mobile app that gives small busi
 
 **Role:** Product Manager | **Scope:** Market validation, positioning, launch planning, success metrics
 
-**Strategy Document ![Document]()
+**Strategy Document ![Document](https://github.com/ann-amboka/Cash-Flow-IQ-Product-Go-To-Market-Strategy/blob/main/Cash-Flow-IQ-GTM-Strategy.md)
 
 ## Contents
 
